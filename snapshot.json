@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-11-11",
-  "updatedAt": "2026-11-11T11:37:21.474Z",
-  "exportedAt": "2026-11-11T11:43:05.601Z",
+  "dataAsOf": "2026-11-18",
+  "updatedAt": "2026-11-18T12:32:22.154Z",
+  "exportedAt": "2026-11-18T12:40:45.186Z",
   "districtCode": "GA-02",
   "data": {
     "DISTRICT": {
@@ -1553,17 +1553,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-11-11-ga02-auto",
-      "startedAt": "2026-11-11T11:37:19.686Z",
-      "completedAt": "2026-11-11T11:37:21.474Z",
+      "id": "run-2026-11-18-ga02-auto",
+      "startedAt": "2026-11-18T12:31:18.521Z",
+      "completedAt": "2026-11-18T12:32:22.154Z",
       "triggerType": "scheduled",
       "sourcesChecked": 11,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-11-11 for GA-02. Sources checked: 11. LLM verifications: 10. 1 lastVerified bump on unchanged sources."
+      "summary": "Automated refresh completed 2026-11-18 for GA-02. Sources checked: 11. LLM verifications: 13. No changes detected; all sources verified unchanged."
     },
-    "NEXT_REFRESH_AT": "2026-11-18T11:37:21.474Z",
+    "NEXT_REFRESH_AT": "2026-11-25T12:32:22.154Z",
     "WEEKLY_REPORT": {
       "id": "wr-ga02-2026-w28",
       "periodStart": "2026-07-09",
